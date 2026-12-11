@@ -1,6 +1,4 @@
 [
-{"timestamp":"2026-12-10T15:00:00Z","vessel_type":"Vessel","vessel_name":"23:15","direction":"upriver"},
-{"timestamp":"2026-12-11T00:15:00Z","vessel_type":"Paddle Steamer","vessel_name":"Dixie Queen","direction":"downriver"},
 {"timestamp":"2026-12-11T22:30:00Z","vessel_type":"Paddle Steamer","vessel_name":"Dixie Queen","direction":"upriver"},
 {"timestamp":"2026-12-11T23:15:00Z","vessel_type":"Paddle Steamer","vessel_name":"Dixie Queen","direction":"downriver"},
 {"timestamp":"2026-12-12T13:15:00Z","vessel_type":"Paddle Steamer","vessel_name":"Dixie Queen","direction":"upriver"},
